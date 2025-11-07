@@ -67,5 +67,3 @@ extras:
   temperature: 0.2
   prompt_version: vision_remote/v1
 ```
-
-Here
