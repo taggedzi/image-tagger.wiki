@@ -37,7 +37,7 @@ Simple select images, or drag/drop those images into the application. IF properl
 ### Sample YAML output
 
 ```yaml
-image: E:\InvokeAI\outputs\images\00c9ddcb-a4a5-4857-a78e-8fac4d1bddc7.png
+image: C:\images\00c9ddcb-a4a5-4857-a78e-8fac4d1bddc7.png
 model: remote.ollama
 caption: A bonsai tree in a modern, dimly lit setting with vibrant neon lights and
   silhouetted figures in the background.
