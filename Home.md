@@ -1,5 +1,3 @@
-# Welcome!
-
 Image Tagger is a cross-platform Python app and library that captions and tags photos. It can run a local BLIP captioning model or connect to an Ollama server so you can choose the workflow that best fits your computer and bandwidth.
 
 ## What you can do
