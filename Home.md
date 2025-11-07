@@ -27,3 +27,45 @@ Here is a screen shot running in Windows:
 <img width="560" height="816" alt="python_gBk3gY3sBb" src="https://github.com/user-attachments/assets/a1e99918-20d3-4552-8777-6d3a3e4a09ba" />
 
 Simple select images, or drag/drop those images into the application. IF properly configured it will call the specified AI model and get it to generate tags and descriptions.  It can output the details into a YAML or JSON sidecar file. It is also able to embed those details into the image file itself IF the image type supports it. 
+
+## Sample output: 
+
+### Sample Image
+
+![00c9ddcb-a4a5-4857-a78e-8fac4d1bddc7](https://github.com/user-attachments/assets/15fc19f6-e000-4e1c-b7b2-f99d5b54daa7)
+
+### Sample YAML output
+
+```yaml
+image: E:\InvokeAI\outputs\images\00c9ddcb-a4a5-4857-a78e-8fac4d1bddc7.png
+model: remote.ollama
+caption: A bonsai tree in a modern, dimly lit setting with vibrant neon lights and
+  silhouetted figures in the background.
+tags:
+- value: bonsai
+- value: tree
+- value: neon
+- value: lights
+- value: silhouette
+- value: figures
+- value: modern
+- value: interior
+- value: dark
+- value: vibrant
+- value: contrast
+- value: artistic
+- value: design
+- value: contemporary
+- value: illuminated
+- value: urban
+- value: style
+- value: minimalist
+- value: sculptural
+extras:
+  backend: ollama
+  remote_model: qwen2.5vl:7b
+  temperature: 0.2
+  prompt_version: vision_remote/v1
+```
+
+Here
