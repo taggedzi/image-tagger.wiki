@@ -21,7 +21,7 @@ Image Tagger is a cross-platform Python app and library that captions and tags p
 
 Here is a screen shot running in Windows:
 
-<img width="1080" height="720" alt="python_vKSZezXsjk" src="https://github.com/user-attachments/assets/8d490f6a-e231-4802-b071-1f5147c5a84b" />
+<img width="1082" height="752" alt="image" src="https://github.com/user-attachments/assets/16dc0cfb-5274-423e-9cb4-e1ce60454856" />
 
 <img width="562" height="908" alt="python_b99UGN75VK" src="https://github.com/user-attachments/assets/cf9b7e2c-8fea-437d-9fd1-e14d5b99f273" />
 
